@@ -1,0 +1,12 @@
+# Laravel
+my-api/.env
+my-api/vendor/
+my-api/storage/logs/*
+my-api/storage/framework/cache/*
+my-api/storage/framework/sessions/*
+my-api/storage/framework/views/*
+
+# React
+my-frontend/.env
+my-frontend/node_modules/
+my-frontend/dist/
