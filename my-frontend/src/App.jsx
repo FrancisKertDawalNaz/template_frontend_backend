@@ -3,6 +3,7 @@ import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import Users from './pages/Users'
 import Reports from './pages/Reports'
+import Settings from './pages/Settings'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Route path="/dashboard" element={<Dashboard />} />
       <Route path="/users" element={<Users />} />
       <Route path="/reports" element={<Reports />} />
+      <Route path="/settings" element={<Settings />} />
     </Routes>
   )
 }
